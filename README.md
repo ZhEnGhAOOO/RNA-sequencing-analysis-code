@@ -48,11 +48,33 @@ Additional packages may be required depending on the specific analysis.
 No non-standard hardware is required.  
 The analysis can be performed on a standard desktop computer (≥8 GB RAM recommended).
 
+
 ---
 
 # Installation Guide
 
-Install the required R packages:
+To install the required R packages, you can execute the following code：
 
-```r
 install.packages(c("tidyverse","pheatmap","clusterProfiler","org.Mm.eg.db","fgsea","ggplot2","VennDiagram","grid","data.table"))
+
+
+Typical installation time: <5 minutes on a standard desktop computer.
+
+---
+
+#Demo
+
+A small demo dataset is provided to demonstrate the analysis workflow.
+
+
+Expected run time: ~10 minutes on a normal desktop computer.
+
+---
+
+#Instructions for use
+
+Users can replace the demo dataset with their own dataset in CSV format.
+
+All figures in the manuscript can be reproduced by running: 
+
+code_demo.R
