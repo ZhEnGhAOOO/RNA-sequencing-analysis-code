@@ -62,7 +62,7 @@ Typical installation time: <5 minutes on a standard desktop computer.
 
 ---
 
-#Demo
+# Demo
 
 A small demo dataset is provided to demonstrate the analysis workflow.
 
@@ -71,10 +71,11 @@ Expected run time: ~10 minutes on a normal desktop computer.
 
 ---
 
-#Instructions for use
+# Instructions for use
 
 Users can replace the demo dataset with their own dataset in CSV format.
 
 All figures in the manuscript can be reproduced by running: 
 
 code_demo.R
+
